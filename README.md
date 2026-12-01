@@ -13,7 +13,7 @@ the count, a map of which decades and kinds are covered, and the register as a
 table you can sort and filter.
 
 <!-- census:start -->
-**143 publications so far** (19 lead, 11 researched, 6 harvesting, 1 blitzing, 106 in the corpus).
+**143 publications so far** (19 lead, 11 researched, 7 harvesting, 1 blitzing, 105 in the corpus).
 <!-- census:end -->
 
 How many should there be? Nobody knows yet, and that number is part of what
@@ -170,7 +170,6 @@ and lists the years it has puzzles from.
 | [Monday Fills (Dave Murchie)](publications/monday-fills.md) | website | US | 2012–ongoing | 749 · 2012–2026 | [its own site](https://www.mondayfills.com/) | corpus |
 | [Morning Brew](publications/morning-brew.md) | website | US | 2021–ongoing | 742 · 2021–2026 | [its own site](https://www.morningbrew.com/games) | corpus |
 | [My Generation](publications/my-generation.md) | magazine | US | 2001–2003 | 10 · 2001–2003 | **Unknown: can you help?** | corpus |
-| [New York Herald Tribune](publications/new-york-herald-tribune.md) | newspaper | New York | 1924–1966 | 1 · 1943 | **Unknown: can you help?** | corpus |
 | [New York Magazine](publications/new-york-magazine.md) | magazine | US | 2010–2026 | 396 · 2010, 2019–2026 | [its own site](https://nymag.com/games) | corpus |
 | [New York Sun](publications/new-york-sun.md) | newspaper | New York | 2002–2009 | 1,746 · 2002–2009 | **Unknown: can you help?** | corpus |
 | [New York World](publications/new-york-world.md) | newspaper | New York | 1913–1931 · 1 sighting | 2 · 1913 | [other papers' reprints of the World's Sunday FUN section (a second copy of each puzzle, printed later)](https://www.newspapers.com/) | corpus |
@@ -225,6 +224,7 @@ and lists the years it has puzzles from.
 | [Judge](publications/judge.md) | magazine | New York | 1924–1925 · 3 sightings | 531 · 1924–1939 | [Internet Archive](https://archive.org/details/pub_judge), [newspapers carrying "Cross Word Funnies, selected by Judge" (copyright 1925)](https://www.newspapers.com/) | blitzing |
 | [Evening Star (Washington)](publications/evening-star-washington.md) | newspaper | Washington, D.C. | 1924–1950 · 6 sightings |  | [Library of Congress, Chronicling America (LCCN sn83045462)](https://www.loc.gov/item/sn83045462/) | harvesting |
 | [GAMES](publications/games.md) | magazine | US | 1977–ongoing |  | [Internet Archive](https://archive.org/details/games_magazine) | harvesting |
+| [New York Herald Tribune](publications/new-york-herald-tribune.md) | newspaper | New York | 1923–1966 · 4 sightings | 1 · 1943 | ProQuest Historical Newspapers (New York Tribune; New York Herald Tribune) | harvesting |
 | [Norfolk Journal and Guide](publications/norfolk-journal-and-guide.md) | newspaper | Norfolk, Virginia | 1925 · 2 sightings |  | page scans downloaded by Alex DeJarnatt, 2026-11-19 (file names in Newspapers.com's form, under the later name "New Journal and Guide"; source to confirm), [ProQuest Historical Black Newspapers (the Norfolk Journal and Guide is one of its 14 titles)](https://about.proquest.com/en/products-services/histnews-bn) | harvesting |
 | [Richmond Planet](publications/richmond-planet.md) | newspaper | Richmond, Virginia | 1924–1925 · 3 sightings |  | page scans downloaded by Alex DeJarnatt, 2026-11-19 (the file names are in Newspapers.com's form; source to confirm) | harvesting |
 | [The Afro-American (Baltimore)](publications/baltimore-afro-american.md) | newspaper | Baltimore, Maryland | 1924–1925 · 3 sightings |  | page scans downloaded by Alex DeJarnatt, 2026-11-19 (the file names are in Newspapers.com's form; source to confirm), [ProQuest Historical Black Newspapers (the Baltimore Afro-American is one of its 14 titles)](https://about.proquest.com/en/products-services/histnews-bn) | harvesting |
