@@ -47,8 +47,10 @@ sources:
   - ../publications/los-angeles-times.md
 ---
 
-Bell sold one of the first syndicated crosswords, by 1924-02-03 in the Indianapolis
-Star (Bell copyright, no number), and the Burlington Free Press ran the Star's
+Bell sold one of the first syndicated crosswords, by 1923-12-16 in the New York
+Tribune's Sunday magazine ("Copyright, Bell Syndicate"; weekly there to 1924-03-23, see
+[new-york-herald-tribune.md](../publications/new-york-herald-tribune.md)) and by
+1924-02-03 in the Indianapolis Star (Bell copyright, no number), and the Burlington Free Press ran the Star's
 1924-03-16 puzzle on 03-13 (Alex DeJarnatt, Newspapers.com, 2026-10-31). The first
 E&P directory (October 1924) lists it, and a Bell ad in the same issue offers "Two
 Crackerjack Puzzle Services". The LA Times ran Bell's daily from 1924-11-27 to at
