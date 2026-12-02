@@ -34,14 +34,15 @@ scans.
 | Omaha Daily News | 1920-07-11 at the latest | "The Cross-Word Puzzle Corner", a reader's puzzle (Lottie M. Arnold of Council Bluffs) | Newspapers.com, Alex DeJarnatt | [omaha-daily-news.md](publications/omaha-daily-news.md) |
 | Buffalo Courier | 1920-10-31 at the latest | "Cross-Word Puzzle Corner", a reader's puzzle (Edgar W. Smith of Brooklyn); same heading as Omaha's, so possibly syndicated | Newspapers.com, Alex DeJarnatt; Campbell 1921 mentions a syndicated puzzle here | [buffalo-courier.md](publications/buffalo-courier.md) |
 | The Boston Globe, Saturday series | 1923-05-26 | probably the Globe's own (not established) | Newspapers.com, Alex DeJarnatt | [boston-globe.md](publications/boston-globe.md) |
+| New York Tribune (Herald Tribune from March 1924) | 1923-12-16 at the latest (Sunday); 1924-11-10 (daily) | the Bell Syndicate's (Sunday, to 1924-03-23); its own from 1924-03-30, the New York Herald's puzzle department carried over ("The Weekly Meeting of the Puzzle Makers", readers' puzzles); its own daily, by named makers | ProQuest, found by Ben Zimmer (2026-12-01) | [new-york-herald-tribune.md](publications/new-york-herald-tribune.md) |
 | The Boston Globe, Wednesday series | 1924-02-06 | probably the Globe's own (not established) | Newspapers.com, Alex DeJarnatt | [boston-globe.md](publications/boston-globe.md) |
 | Chicago Tribune | 1924-09-14 (Sunday); 1924-12-15 (daily) | its own (readers' puzzles, paid, by February 1925) | Internet Archive, Alex DeJarnatt | [chicago-tribune.md](publications/chicago-tribune.md) |
 | Boston Globe, daily | 1924-10-06 | the Globe's own ("The Globe Cross-Word Puzzle", no syndicate credit) | Newspapers.com | [boston-globe.md](publications/boston-globe.md) |
 | Judge | 1924-11-01 | its own, from readers | Internet Archive | [judge.md](publications/judge.md) |
 | Los Angeles Times | 1924-11-02 (Sunday); 1924-11-27 (daily) | unknown (Sunday); Bell Syndicate (daily) | Newspapers.com, gxd | [los-angeles-times.md](publications/los-angeles-times.md) |
 
-Syndicates were selling crosswords earlier in 1924 (a Bell puzzle ran in the Indianapolis
-Star on 1924-02-03; see [bell-mcclure.md](syndicates/bell-mcclure.md)), and from October
+Syndicates were selling crosswords before that (a Bell puzzle ran in the New York Tribune
+on 1923-12-16 and in the Indianapolis Star on 1924-02-03; see [bell-mcclure.md](syndicates/bell-mcclure.md)), and from October
 they are on the record: E&P's first Syndicate Directory (1924-10-25) lists nine crossword features from eight syndicates (Bell, International, King, Ledger
 (two), McClure, Metropolitan, the Herald Tribune, and the New York World Syndicate, so
 by then the World was selling its puzzle formally), and a Metropolitan ad of
