@@ -75,16 +75,18 @@ each was read against the scan.
 Readers credited with puzzles on the Afro's Magazine Page; see
 [publications/baltimore-afro-american.md](../publications/baltimore-afro-american.md).
 
-- **Georgeanna McMechen, 2007 McCulloh street** ("Contributed by", 1925-02-14): one of
-  the four daughters (Mildred, Edythe, Katherine, Georgeanna) of George W. F. McMechen
-  and his wife Mildred, per a look-up by Alex DeJarnatt, 2026-11-19 (source not yet
-  recorded here). George W. F. McMechen was the Black lawyer whose move to McCulloh
-  Street in 1910 set off Baltimore's residential segregation ordinance (recalled, not
-  yet cited). A "Georgia McMechen" is among the honorable mentions for solving on
-  1924-12-27, with no address printed: probably the same person. George's sisters were
-  Ada, Emma, Mary, Lelia and Ethel, so none of them is the Georgia.
+- **Georgeanna McMechen, 2007 McCulloh street** ("Contributed by", 1925-02-14):
+  confirmed by name and address as a daughter of the lawyer George W. F. McMechen; now
+  in [georgeanna-mcmechen.md](georgeanna-mcmechen.md).
 - **A. B. Koger, 4419 Craddock avenue** ("Submitted by", 1925-01-10): possibly A. Briscoe
-  Koger, a Black Baltimore lawyer and writer on Black Maryland history (recalled, not
-  checked). A "Linwood R. Koger" is among the honorable mentions on 1925-02-07.
+  Koger (c. 1892–1977), born in Reidsville, North Carolina; Howard University law
+  degree 1924, admitted to the Maryland bar 1925-12-01, a Baltimore attorney for 30
+  years and a historian of Black Maryland (Maryland State Archives,
+  https://msa.maryland.gov/megafile/msa/speccol/sc3500/sc3520/013600/013695/html/13695bio.html,
+  read 2026-12-12). The dates fit: he would have been a new law graduate, not yet at
+  the bar, when the puzzle ran. The Archives page gives no home address and no
+  family, so nothing yet ties him to 4419 Craddock; a 1925 Baltimore city directory or
+  the 1930 census would. A "Linwood R. Koger" is among the honorable mentions on
+  1925-02-07.
 - **John E. Cole, Jr., 514 Pressman street** ("Submitted by", 1925-01-24): not looked up.
 - **"The janitor at School No. 100"** (1925-02-07): not named.
